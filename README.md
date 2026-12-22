@@ -11,5 +11,7 @@ If you use this code or data, please cite this repository:
 
 D'Ascanio, R., et al. (2026). *wastewater_alkalinity_model* (v1.0.0). Zenodo.
 
+DOI: https://doi.org/10.5281/zenodo.25535207
+
 A paper describing this work is in preparation. See the GitHub
 repository for the latest citation.
